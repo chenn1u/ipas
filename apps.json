@@ -2,6 +2,7 @@
   "identifier": "com.chenniu.ipas",
   "name": "IPAs",
   "description": "LiveContainer IPA 源",
+  "iconURL": "https://avatars.githubusercontent.com/u/28389510?s=1024&v=4",
   "apps": [
     {
       "name": "Erosion",
