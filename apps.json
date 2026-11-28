@@ -45,6 +45,20 @@
       "versionDescription": "同步上游最新 Release。",
       "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
       "size": 6774794
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "文件浏览与应用数据管理工具",
+      "localizedDescription": "基于 worse_query 的 iOS 文件浏览器、应用数据管理器与缓存清理工具，无需越狱或内核漏洞即可访问其他应用和系统容器。支持 iOS 26.0–26.7.2 与 iOS 27.0–27.3 beta 1；iOS 27.3 beta 2 及以上因上游补丁不可用。",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "category": "utilities",
+      "version": "0.9.31",
+      "versionDate": "2026-11-28",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+      "size": 2291693
     }
   ]
 }

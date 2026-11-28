@@ -11,6 +11,7 @@ SOURCES = [
     {"bundleIdentifier": "com.jbdotparty.Erosion", "repo": "Kianuni/Erosion-CN"},
     {"bundleIdentifier": "app.local.iPadn", "repo": "mengangs/ipadn", "exclude": "lite"},
     {"bundleIdentifier": "com.huami.gestultx", "repo": "huami1314/GestaltX"},
+    {"bundleIdentifier": "cz.kolbi.wqfiles", "repo": "kolbicz/WQFiles"},
 ]
 
 headers = {
