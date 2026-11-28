@@ -1,3 +1,7 @@
 # ipas
 
-LiveContainer IPA 源仓库。具体应用待定，后续添加。
+LiveContainer IPA 源仓库，当前收录 Erosion、iPadn、GestaltX、WQ Files。
+
+源文件：`https://raw.githubusercontent.com/chenniu/ipas/main/apps.json`
+
+每天 00:00 UTC 自动同步上游最新 Release，也可在 GitHub Actions 手动触发。

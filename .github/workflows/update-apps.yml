@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Sync Erosion to latest release
+      - name: Sync apps to latest releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_apps.py
@@ -25,6 +25,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "apps.json already up to date"
           else
-            git commit -m "chore: sync Erosion to latest release"
+            git commit -m "chore: sync apps to latest releases"
             git push
           fi
