@@ -17,6 +17,20 @@
       "versionDescription": "同步上游最新 Release。",
       "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
       "size": 7081576
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store 应用搜索与下载工具",
+      "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持 iPhone、iPad、Apple TV 与 Mac 应用，包括历史版本与已下架应用。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+      "category": "utilities",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300
     }
   ]
 }
