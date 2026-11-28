@@ -1,0 +1,21 @@
+{
+  "identifier": "com.chenniu.ipas",
+  "name": "IPAs",
+  "description": "LiveContainer IPA 源",
+  "apps": [
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS 系统配置工具箱",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语，防白苹果安全加固版）。",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "category": "utilities",
+      "version": "1.0.8",
+      "versionDate": "2026-11-28",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+      "size": 7081576
+    }
+  ]
+}
