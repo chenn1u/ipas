@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import os
 import re
 import urllib.request
 from pathlib import Path
@@ -9,13 +10,14 @@ APPS_JSON = ROOT / "apps.json"
 BUNDLE_ID = "com.jbdotparty.Erosion"
 RELEASE_API = "https://api.github.com/repos/Kianuni/Erosion-CN/releases/latest"
 
-request = urllib.request.Request(
-    RELEASE_API,
-    headers={
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "ipas-source-updater",
-    },
-)
+headers = {
+    "Accept": "application/vnd.github+json",
+    "User-Agent": "ipas-source-updater",
+}
+if os.environ.get("GITHUB_TOKEN"):
+    headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+
+request = urllib.request.Request(RELEASE_API, headers=headers)
 with urllib.request.urlopen(request, timeout=30) as response:
     release = json.load(response)
 
