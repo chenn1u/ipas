@@ -31,6 +31,20 @@
       "versionDescription": "同步上游最新 Release。",
       "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
       "size": 50052300
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "MobileGestalt 编辑工具",
+      "localizedDescription": "适用于 iPhone 和 iPad 的 MobileGestalt 编辑工具，提供显示、设备、iPad、Apple 智能等预设，以及字段编辑、更改管理、备份与注销功能。需 iOS / iPadOS 27.x，详见上游说明。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "version": "1.1.1",
+      "versionDate": "2026-11-13",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794
     }
   ]
 }
