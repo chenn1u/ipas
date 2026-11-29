@@ -54,11 +54,11 @@
       "localizedDescription": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具，支持定格定位、沿真实道路规划的轨迹模拟、海拔匹配与多源地图，无需电脑、配对文件或代理。需有效 MFi-v3 凭据，支持 iOS / iPadOS 16.0 及以上。",
       "iconURL": "https://raw.githubusercontent.com/Reukix/Reloc/main/Reloc/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "versionDate": "2026-11-28",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
-      "size": 3777311
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+      "size": 4452977
     },
     {
       "name": "WQ Files",
