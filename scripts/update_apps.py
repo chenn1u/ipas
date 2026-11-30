@@ -12,7 +12,6 @@ SOURCES = [
     {"bundleIdentifier": "app.local.iPadn", "repo": "mengangs/ipadn", "exclude": "lite"},
     {"bundleIdentifier": "com.huami.gestultx", "repo": "huami1314/GestaltX"},
     {"bundleIdentifier": "cz.kolbi.wqfiles", "repo": "kolbicz/WQFiles"},
-    {"bundleIdentifier": "dev.reloc.ios", "repo": "Reukix/Reloc"},
     {"bundleIdentifier": "com.muxui.ParcelHelper", "repo": "O96u/ParcelHelper"},
     {"bundleIdentifier": "mumu.pduola.WQManager", "repo": "hseons/WQManager"},
     {
