@@ -1,6 +1,6 @@
 # ipas
 
-LiveContainer IPA 源仓库，当前收录 Erosion、iPadn、GestaltX、WQ Files、Reloc。
+LiveContainer IPA 源仓库，当前收录 Erosion、iPadn、GestaltX、WQ Files、Reloc、ParcelHelper。
 
 源文件：`https://raw.githubusercontent.com/chenniu/ipas/main/apps.json`
 

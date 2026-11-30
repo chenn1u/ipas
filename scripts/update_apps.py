@@ -13,6 +13,7 @@ SOURCES = [
     {"bundleIdentifier": "com.huami.gestultx", "repo": "huami1314/GestaltX"},
     {"bundleIdentifier": "cz.kolbi.wqfiles", "repo": "kolbicz/WQFiles"},
     {"bundleIdentifier": "dev.reloc.ios", "repo": "Reukix/Reloc"},
+    {"bundleIdentifier": "com.muxui.ParcelHelper", "repo": "O96u/ParcelHelper"},
 ]
 
 headers = {

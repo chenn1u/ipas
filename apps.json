@@ -61,6 +61,20 @@
       "size": 4452977
     },
     {
+      "name": "ParcelHelper",
+      "bundleIdentifier": "com.muxui.ParcelHelper",
+      "developerName": "O96u",
+      "subtitle": "快递取件与物流管理工具",
+      "localizedDescription": "整理取件码、运单号与物流轨迹，支持淘宝、京东、菜鸟、拼多多、丰巢等平台账号授权同步，以及待取、在途、签收和已取件状态管理、通知、实时活动与小组件。平台页面变化可能导致同步失败，重要取件信息请以官方应用为准。",
+      "iconURL": "https://raw.githubusercontent.com/O96u/ParcelHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "version": "1.2.3",
+      "versionDate": "2026-11-24",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.3/ParcelHelper.ipa",
+      "size": 5916218
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
