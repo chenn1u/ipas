@@ -15,6 +15,11 @@ SOURCES = [
     {"bundleIdentifier": "dev.reloc.ios", "repo": "Reukix/Reloc"},
     {"bundleIdentifier": "com.muxui.ParcelHelper", "repo": "O96u/ParcelHelper"},
     {"bundleIdentifier": "mumu.pduola.WQManager", "repo": "hseons/WQManager"},
+    {
+        "bundleIdentifier": "com.yingshib.xg",
+        "repo": "Xanerix/guoapp",
+        "version_regex": r"^app-v([0-9.]+)",
+    },
 ]
 
 headers = {
@@ -32,6 +37,15 @@ def latest_release(repo):
     )
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
+
+
+def version_of(tag, pattern=None):
+    if not pattern:
+        return re.sub(r"^v", "", tag)
+    match = re.search(pattern, tag)
+    if not match:
+        raise SystemExit(f"Tag {tag} does not match {pattern}")
+    return match.group(1)
 
 
 def ipa_asset(release, exclude=None):
@@ -56,7 +70,7 @@ for source in SOURCES:
         raise SystemExit(f"App {source['bundleIdentifier']} not found in apps.json")
 
     app.update({
-        "version": re.sub(r"^v", "", release["tag_name"]),
+        "version": version_of(release["tag_name"], source.get("version_regex")),
         "versionDate": release["published_at"][:10],
         "versionDescription": "同步上游最新 Release。",
         "downloadURL": asset["browser_download_url"],

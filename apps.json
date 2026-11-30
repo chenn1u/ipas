@@ -101,6 +101,20 @@
       "versionDescription": "同步上游最新 Release。",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
       "size": 2291693
+    },
+    {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "多端开源影视播放应用",
+      "localizedDescription": "基于 Flutter 的多端影视应用（改编自 fish2018 源码），内置红果站源，其余站源在「我的 › 模块」中安装。提供发现、搜索、选集播放与弹幕，支持追剧列表、观看记录、离线下载（自动合成为 mp4）以及系统画中画与后台音频播放。需自行签名安装。",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "category": "entertainment",
+      "version": "2.0.4",
+      "versionDate": "2026-11-27",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-ios-unsigned.ipa",
+      "size": 34334761
     }
   ]
 }
