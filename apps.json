@@ -68,11 +68,11 @@
       "localizedDescription": "面向 iOS 26+ 的开源 App 数据管理与缓存清理工具，无需越狱。可枚举已安装 App 的数据容器并查看占用，将选定 App 的 Documents、Library 打包为可校验的 .wqbackup 备份并支持写前自动安全备份、哈希校验与失败回滚，以及单独清理所选 App 的 Library/Caches 与 tmp。依赖 worse_query 沙盒扩展技巧，使用前请阅读上游安全说明。",
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
-      "version": "0.6.1",
-      "versionDate": "2026-11-29",
+      "version": "0.6.2",
+      "versionDate": "2026-12-01",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-      "size": 1057835
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+      "size": 1137838
     },
     {
       "name": "WQ Files",
@@ -96,11 +96,11 @@
       "localizedDescription": "基于 Flutter 的多端影视应用（改编自 fish2018 源码），内置红果站源，其余站源在「我的 › 模块」中安装。提供发现、搜索、选集播放与弹幕，支持追剧列表、观看记录、离线下载（自动合成为 mp4）以及系统画中画与后台音频播放。需自行签名安装。",
       "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "category": "entertainment",
-      "version": "2.0.5",
-      "versionDate": "2026-11-30",
+      "version": "2.0.6",
+      "versionDate": "2026-12-02",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
-      "size": 34755551
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+      "size": 49682434
     },
     {
       "name": "Coda",
