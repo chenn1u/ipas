@@ -19,6 +19,7 @@ SOURCES = [
         "repo": "Xanerix/guoapp",
         "version_regex": r"^app-v([0-9.]+)",
     },
+    {"bundleIdentifier": "wow.caicai.coda", "repo": "Wow-CaiCai/Coda"},
 ]
 
 headers = {
