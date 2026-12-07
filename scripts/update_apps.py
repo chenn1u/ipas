@@ -20,7 +20,7 @@ SOURCES = [
         "repo": "Xanerix/guoapp",
         "version_regex": r"^app-v([0-9.]+)",
     },
-    {"bundleIdentifier": "com.example.wcduoglass", "repo": "PIE-xu/WCDuoGlass"},
+    {"bundleIdentifier": "com.huami.wclab", "repo": "huami1314/WCLab"},
 ]
 
 headers = {
