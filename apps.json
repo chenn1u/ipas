@@ -115,6 +115,20 @@
       "versionDescription": "同步上游最新 Release。",
       "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
       "size": 10058226
+    },
+    {
+      "name": "WCDuoGlass",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "developerName": "PIE-xu",
+      "subtitle": "微信液态玻璃界面开关",
+      "localizedDescription": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面：不注入 dylib、不重签微信、不越狱，只改写微信本地的实验缓存文件。依赖 iOS 沙盒漏洞（iOS 27.3 beta 2 起已修补），要求微信 8.0.81，侧载时需保留 App Groups；仅作者单机验证，使用前请备份微信数据，后果自负。",
+      "iconURL": "https://opengraph.githubassets.com/1/PIE-xu/WCDuoGlass",
+      "category": "utilities",
+      "version": "1.0.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass-1.0.1.ipa",
+      "size": 186576
     }
   ]
 }

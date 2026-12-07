@@ -20,6 +20,7 @@ SOURCES = [
         "version_regex": r"^app-v([0-9.]+)",
     },
     {"bundleIdentifier": "wow.caicai.coda", "repo": "Wow-CaiCai/Coda"},
+    {"bundleIdentifier": "com.example.wcduoglass", "repo": "PIE-xu/WCDuoGlass"},
 ]
 
 headers = {
