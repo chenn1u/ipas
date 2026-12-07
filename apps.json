@@ -103,20 +103,6 @@
       "size": 49682434
     },
     {
-      "name": "Coda",
-      "bundleIdentifier": "wow.caicai.coda",
-      "developerName": "Wow-CaiCai",
-      "subtitle": "多平台原生音乐客户端",
-      "localizedDescription": "面向 iPhone、iPad 与 Mac 的原生 SwiftUI 音乐客户端，可在同一界面搜索、收藏与播放网易云音乐、QQ 音乐、酷狗音乐、汽水音乐，提供原生播放、歌词、歌单与多平台账号管理，各平台能力不同。iOS 版 IPA 未签名，需自行签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png",
-      "category": "entertainment",
-      "version": "0.1.5",
-      "versionDate": "2026-12-05",
-      "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-      "size": 10058226
-    },
-    {
       "name": "WCDuoGlass",
       "bundleIdentifier": "com.example.wcduoglass",
       "developerName": "PIE-xu",

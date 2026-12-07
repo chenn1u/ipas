@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -19,7 +20,6 @@ SOURCES = [
         "repo": "Xanerix/guoapp",
         "version_regex": r"^app-v([0-9.]+)",
     },
-    {"bundleIdentifier": "wow.caicai.coda", "repo": "Wow-CaiCai/Coda"},
     {"bundleIdentifier": "com.example.wcduoglass", "repo": "PIE-xu/WCDuoGlass"},
 ]
 
@@ -61,7 +61,14 @@ def ipa_asset(release, exclude=None):
 data = json.loads(APPS_JSON.read_text(encoding="utf-8"))
 
 for source in SOURCES:
-    release = latest_release(source["repo"])
+    try:
+        release = latest_release(source["repo"])
+    except urllib.error.HTTPError as error:
+        # 404 表示仓库无 Release（如被删除或整改），跳过该源，条目留给人工处理
+        if error.code == 404:
+            print(f"skip {source['repo']}: no release")
+            continue
+        raise
     asset = ipa_asset(release, source.get("exclude"))
     app = next(
         (item for item in data["apps"] if item.get("bundleIdentifier") == source["bundleIdentifier"]),
