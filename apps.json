@@ -82,11 +82,11 @@
       "localizedDescription": "基于 worse_query 的 iOS 文件浏览器、应用数据管理器与缓存清理工具，无需越狱或内核漏洞即可访问其他应用和系统容器。支持 iOS 26.0–26.7.2 与 iOS 27.0–27.3 beta 1；iOS 27.3 beta 2 及以上因上游补丁不可用。",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
-      "version": "0.9.40",
-      "versionDate": "2026-12-04",
+      "version": "0.9.50",
+      "versionDate": "2026-12-07",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-      "size": 2411848
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+      "size": 3618141
     },
     {
       "name": "小果影视",
@@ -110,11 +110,25 @@
       "localizedDescription": "微信实验室：在 iPhone 上开关微信的灰度实验（液态玻璃、首页右上角搜索、半屏相册、朋友圈个人页改版等），不注入、不重签微信，无需越狱，只改写微信本地的实验缓存。支持 iOS 27.3 beta 1 及以下（iOS 26.x 需 alt flags），依赖 worse_query，签名证书需提供可用的 App Group；巨魔用户可用上游的 .tipa。写入前需彻底退出微信，关开关会还原到首次修改前的状态。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
-      "version": "1.0.3",
-      "versionDate": "2026-12-06",
+      "version": "1.0.4",
+      "versionDate": "2026-12-07",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.3/WCLab_1.0.3.ipa",
-      "size": 835208
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+      "size": 993354
+    },
+    {
+      "name": "XMGO",
+      "bundleIdentifier": "com.xmgo.player",
+      "developerName": "juzinailao",
+      "subtitle": "第三方喜马拉雅听书客户端",
+      "localizedDescription": "基于 Flutter 的第三方喜马拉雅音频客户端，沿用 XMPlus 的音频业务：浏览推荐、榜单与分类，搜索专辑、声音与主播，书架管理收藏、收听历史与下载，播放器支持队列、倍速与定时关闭，外观可选浅色、深色或跟随系统（iOS 26 支持原生 Liquid Glass）。需自行签名安装，覆盖安装能否保留资料取决于签名所用的应用标识。",
+      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
+      "category": "entertainment",
+      "version": "0.1.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
+      "size": 27988910
     }
   ]
 }

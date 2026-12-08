@@ -21,6 +21,7 @@ SOURCES = [
         "version_regex": r"^app-v([0-9.]+)",
     },
     {"bundleIdentifier": "com.huami.wclab", "repo": "huami1314/WCLab"},
+    {"bundleIdentifier": "com.xmgo.player", "repo": "juzinailao/XMGO"},
 ]
 
 headers = {
