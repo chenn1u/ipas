@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 APPS_JSON = ROOT / "apps.json"
+README = ROOT / "README.md"
 SOURCES = [
     {"bundleIdentifier": "com.jbdotparty.Erosion", "repo": "Kianuni/Erosion-CN"},
     {"bundleIdentifier": "app.local.iPadn", "repo": "mengangs/ipadn", "exclude": "lite"},
@@ -87,3 +88,25 @@ for source in SOURCES:
     })
 
 APPS_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+homepages = {
+    source["bundleIdentifier"]: f"https://github.com/{source['repo']}" for source in SOURCES
+}
+table = ["| 软件 | 主页 | 版本 |", "| --- | --- | --- |"]
+for app in data["apps"]:
+    homepage = homepages.get(app["bundleIdentifier"], "")
+    table.append(f"| {app['name']} | {homepage} | {app['version']} |")
+
+readme = README.read_text(encoding="utf-8")
+if "<!-- apps:begin -->" not in readme:
+    raise SystemExit("README.md 缺少 <!-- apps:begin --> 标记")
+# 用函数作为替换值，避免表格里的反斜杠被当成转义
+readme = re.sub(
+    r"<!-- apps:begin -->\n.*?<!-- apps:end -->",
+    lambda _: f"<!-- apps:begin -->\n{chr(10).join(table)}\n<!-- apps:end -->",
+    readme,
+    count=1,
+    flags=re.S,
+)
+README.write_text(readme, encoding="utf-8")
+print(f"updated {len(data['apps'])} apps in apps.json and README.md")
