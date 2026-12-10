@@ -13,7 +13,7 @@ LiveContainer IPA 源仓库。
 | iPadn | https://github.com/mengangs/ipadn | 2.3.5 |
 | GestaltX | https://github.com/huami1314/GestaltX | 1.1.1 |
 | ParcelHelper | https://github.com/O96u/ParcelHelper | 1.2.3 |
-| WQManager | https://github.com/hseons/WQManager | 0.7.0 |
+| WQManager | https://github.com/hseons/WQManager | 0.7.1 |
 | WQ Files | https://github.com/kolbicz/WQFiles | 0.9.50 |
 | 小果影视 | https://github.com/Xanerix/guoapp | 2.0.6 |
 | WCLab | https://github.com/huami1314/WCLab | 1.0.4 |
