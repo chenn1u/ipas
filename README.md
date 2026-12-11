@@ -14,7 +14,7 @@ LiveContainer IPA 源仓库。
 | GestaltX | https://github.com/huami1314/GestaltX | 1.1.1 |
 | ParcelHelper | https://github.com/O96u/ParcelHelper | 1.2.3 |
 | WQManager | https://github.com/hseons/WQManager | 0.7.1 |
-| WQ Files | https://github.com/kolbicz/WQFiles | 0.9.50 |
+| WQ Files | https://github.com/kolbicz/WQFiles | 0.9.51 |
 | 小果影视 | https://github.com/Xanerix/guoapp | 2.0.6 |
 | WCLab | https://github.com/huami1314/WCLab | 1.0.4 |
 | XMGO | https://github.com/juzinailao/XMGO | 0.1.0 |
