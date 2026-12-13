@@ -1,7 +1,7 @@
 {
   "identifier": "com.chenn1u.ipas",
   "name": "IPAs",
-  "description": "LiveContainer IPA 源",
+  "description": "iOS 侧载 IPA 源",
   "iconURL": "https://avatars.githubusercontent.com/u/28389510?s=1024&v=4",
   "apps": [
     {
@@ -11,12 +11,10 @@
       "subtitle": "iOS 系统配置工具箱",
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语，防白苹果安全加固版）。",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "category": "utilities",
       "version": "1.0.9",
       "versionDate": "2026-12-12",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-      "size": 7088180
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa"
     },
     {
       "name": "iPadn",
@@ -25,12 +23,10 @@
       "subtitle": "App Store 应用搜索与下载工具",
       "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持 iPhone、iPad、Apple TV 与 Mac 应用，包括历史版本与已下架应用。",
       "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
-      "category": "utilities",
       "version": "2.3.5",
       "versionDate": "2026-11-23",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-      "size": 50052300
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa"
     },
     {
       "name": "GestaltX",
@@ -39,12 +35,10 @@
       "subtitle": "MobileGestalt 编辑工具",
       "localizedDescription": "适用于 iPhone 和 iPad 的 MobileGestalt 编辑工具，提供显示、设备、iPad、Apple 智能等预设，以及字段编辑、更改管理、备份与注销功能。需 iOS / iPadOS 27.x，详见上游说明。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
       "version": "1.1.1",
       "versionDate": "2026-11-13",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa"
     },
     {
       "name": "ParcelHelper",
@@ -53,12 +47,10 @@
       "subtitle": "快递取件与物流管理工具",
       "localizedDescription": "整理取件码、运单号与物流轨迹，支持淘宝、京东、菜鸟、拼多多、丰巢等平台账号授权同步，以及待取、在途、签收和已取件状态管理、通知、实时活动与小组件。平台页面变化可能导致同步失败，重要取件信息请以官方应用为准。",
       "iconURL": "https://raw.githubusercontent.com/O96u/ParcelHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
       "version": "1.2.3",
       "versionDate": "2026-11-24",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.3/ParcelHelper.ipa",
-      "size": 5916218
+      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.3/ParcelHelper.ipa"
     },
     {
       "name": "WQManager",
@@ -67,12 +59,10 @@
       "subtitle": "应用数据备份与缓存清理工具",
       "localizedDescription": "面向 iOS 26+ 的开源 App 数据管理与缓存清理工具，无需越狱。可枚举已安装 App 的数据容器并查看占用，将选定 App 的 Documents、Library 打包为可校验的 .wqbackup 备份并支持写前自动安全备份、哈希校验与失败回滚，以及单独清理所选 App 的 Library/Caches 与 tmp。依赖 worse_query 沙盒扩展技巧，使用前请阅读上游安全说明。",
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "category": "utilities",
       "version": "0.7.1",
       "versionDate": "2026-12-10",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-      "size": 1725248
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa"
     },
     {
       "name": "WQ Files",
@@ -81,12 +71,10 @@
       "subtitle": "文件浏览与应用数据管理工具",
       "localizedDescription": "基于 worse_query 的 iOS 文件浏览器、应用数据管理器与缓存清理工具，无需越狱或内核漏洞即可访问其他应用和系统容器。支持 iOS 26.0–26.7.2 与 iOS 27.0–27.3 beta 1；iOS 27.3 beta 2 及以上因上游补丁不可用。",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "category": "utilities",
-      "version": "0.9.51",
-      "versionDate": "2026-12-10",
+      "version": "0.9.63",
+      "versionDate": "2026-12-12",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-      "size": 3678660
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa"
     },
     {
       "name": "小果影视",
@@ -95,12 +83,10 @@
       "subtitle": "多端开源影视播放应用",
       "localizedDescription": "基于 Flutter 的多端影视应用（改编自 fish2018 源码），内置红果站源，其余站源在「我的 › 模块」中安装。提供发现、搜索、选集播放与弹幕，支持追剧列表、观看记录、离线下载（自动合成为 mp4）以及系统画中画与后台音频播放。需自行签名安装。",
       "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "category": "entertainment",
       "version": "2.0.6",
       "versionDate": "2026-12-02",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
-      "size": 49682434
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa"
     },
     {
       "name": "WCLab",
@@ -109,12 +95,10 @@
       "subtitle": "微信灰度实验开关",
       "localizedDescription": "微信实验室：在 iPhone 上开关微信的灰度实验（液态玻璃、首页右上角搜索、半屏相册、朋友圈个人页改版等），不注入、不重签微信，无需越狱，只改写微信本地的实验缓存。支持 iOS 27.3 beta 1 及以下（iOS 26.x 需 alt flags），依赖 worse_query，签名证书需提供可用的 App Group；巨魔用户可用上游的 .tipa。写入前需彻底退出微信，关开关会还原到首次修改前的状态。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
       "version": "2.0.3",
       "versionDate": "2026-12-12",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-      "size": 1138249
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa"
     },
     {
       "name": "XMGO",
@@ -123,12 +107,10 @@
       "subtitle": "第三方喜马拉雅听书客户端",
       "localizedDescription": "基于 Flutter 的第三方喜马拉雅音频客户端，沿用 XMPlus 的音频业务：浏览推荐、榜单与分类，搜索专辑、声音与主播，书架管理收藏、收听历史与下载，播放器支持队列、倍速与定时关闭，外观可选浅色、深色或跟随系统（iOS 26 支持原生 Liquid Glass）。需自行签名安装，覆盖安装能否保留资料取决于签名所用的应用标识。",
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
-      "category": "entertainment",
       "version": "0.1.0",
       "versionDate": "2026-12-08",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-      "size": 27988910
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa"
     }
   ]
 }

@@ -8,7 +8,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 APPS_JSON = ROOT / "apps.json"
+QNQ_JSON = ROOT / "qnq.json"
 README = ROOT / "README.md"
+QNQ_SOURCE_URL = "https://raw.githubusercontent.com/chenn1u/ipas/main/qnq.json"
 SOURCES = [
     {"bundleIdentifier": "com.jbdotparty.Erosion", "repo": "Kianuni/Erosion-CN"},
     {"bundleIdentifier": "app.local.iPadn", "repo": "mengangs/ipadn", "exclude": "lite"},
@@ -61,6 +63,7 @@ def ipa_asset(release, exclude=None):
 
 
 data = json.loads(APPS_JSON.read_text(encoding="utf-8"))
+sizes = {}
 
 for source in SOURCES:
     try:
@@ -79,15 +82,49 @@ for source in SOURCES:
     if app is None:
         raise SystemExit(f"App {source['bundleIdentifier']} not found in apps.json")
 
+    # apps.json 只留 LiveContainer 会读的键，size 仅全能签那份需要，单独存起来
+    sizes[app["bundleIdentifier"]] = asset["size"]
+    app.pop("size", None)
+    app.pop("category", None)
     app.update({
         "version": version_of(release["tag_name"], source.get("version_regex")),
         "versionDate": release["published_at"][:10],
         "versionDescription": "同步上游最新 Release。",
         "downloadURL": asset["browser_download_url"],
-        "size": asset["size"],
     })
 
 APPS_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+# 全能签（NSKSign）单独一份：根键、字段类型、详情文本都按它自己的规范走
+qnq = {
+    "name": data["name"],
+    "message": data["description"],
+    "identifier": QNQ_SOURCE_URL,
+    "sourceURL": QNQ_SOURCE_URL,
+    "sourceicon": data["iconURL"],
+    "payURL": "",
+    "unlockURL": "",
+    "apps": [
+        {
+            "name": app["name"],
+            "type": "1",
+            "version": app["version"],
+            # 全能签按带时区的 ISO8601 解析日期
+            "versionDate": app["versionDate"] + "T00:00:00+08:00",
+            # 全能签的应用详情只显示这个字段，用副标题作简短描述
+            "versionDescription": app.get("subtitle") or app.get("localizedDescription", ""),
+            "lock": "0",
+            "downloadURL": app["downloadURL"],
+            "isLanZouCloud": "0",
+            "iconURL": app["iconURL"],
+            "tintColor": "",
+            "size": str(sizes[app["bundleIdentifier"]]),
+        }
+        for app in data["apps"]
+    ],
+}
+assert all(a["size"].isdigit() and a["versionDescription"] and "+08:00" in a["versionDate"] for a in qnq["apps"])
+QNQ_JSON.write_text(json.dumps(qnq, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 homepages = {
     source["bundleIdentifier"]: f"https://github.com/{source['repo']}" for source in SOURCES
@@ -109,4 +146,4 @@ readme = re.sub(
     flags=re.S,
 )
 README.write_text(readme, encoding="utf-8")
-print(f"updated {len(data['apps'])} apps in apps.json and README.md")
+print(f"updated {len(data['apps'])} apps in apps.json, qnq.json and README.md")
