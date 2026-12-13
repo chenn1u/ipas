@@ -2,7 +2,7 @@
 
 LiveContainer IPA 源仓库。
 
-源文件：`https://raw.githubusercontent.com/chenniu/ipas/main/apps.json`
+源文件：`https://raw.githubusercontent.com/chenn1u/ipas/main/apps.json`
 
 ## 收录应用
 
