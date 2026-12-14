@@ -71,10 +71,10 @@
       "subtitle": "文件浏览与应用数据管理工具",
       "localizedDescription": "基于 worse_query 的 iOS 文件浏览器、应用数据管理器与缓存清理工具，无需越狱或内核漏洞即可访问其他应用和系统容器。支持 iOS 26.0–26.7.2 与 iOS 27.0–27.3 beta 1；iOS 27.3 beta 2 及以上因上游补丁不可用。",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "version": "0.9.71",
-      "versionDate": "2026-12-13",
+      "version": "0.9.72",
+      "versionDate": "2026-12-14",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa"
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa"
     },
     {
       "name": "小果影视",
@@ -111,6 +111,18 @@
       "versionDate": "2026-12-08",
       "versionDescription": "同步上游最新 Release。",
       "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa"
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huamidev",
+      "subtitle": "钱包卡面与系统定制工具",
+      "localizedDescription": "iOS 16.0–27.3 系统定制工具：修改钱包卡面、自定义应用图标与角标、状态栏覆盖（运营商、网络类型、信号、时间、电量等）、相机开关、系统微调、通话录音提示音静音，并提供快捷指令与 iOS 18+ 控制中心组件。无需 App Group 或配对文件。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "version": "0.2.3",
+      "versionDate": "2026-12-14",
+      "versionDescription": "同步上游最新 Release。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa"
     }
   ]
 }

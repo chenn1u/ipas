@@ -75,15 +75,15 @@
     {
       "name": "WQ Files",
       "type": "1",
-      "version": "0.9.71",
-      "versionDate": "2026-12-13T00:00:00+08:00",
+      "version": "0.9.72",
+      "versionDate": "2026-12-14T00:00:00+08:00",
       "versionDescription": "文件浏览与应用数据管理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "",
-      "size": "3893984"
+      "size": "3983302"
     },
     {
       "name": "小果影视",
@@ -123,6 +123,19 @@
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
       "tintColor": "",
       "size": "27988910"
+    },
+    {
+      "name": "Facet",
+      "type": "1",
+      "version": "0.2.3",
+      "versionDate": "2026-12-14T00:00:00+08:00",
+      "versionDescription": "钱包卡面与系统定制工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "",
+      "size": "1597951"
     }
   ]
 }
