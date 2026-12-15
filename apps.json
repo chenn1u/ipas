@@ -11,10 +11,10 @@
       "subtitle": "iOS 系统配置工具箱",
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语，防白苹果安全加固版）。",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.9",
-      "versionDate": "2026-12-12",
+      "version": "1.0.10",
+      "versionDate": "2026-12-15",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa"
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa"
     },
     {
       "name": "iPadn",
@@ -47,10 +47,10 @@
       "subtitle": "快递取件与物流管理工具",
       "localizedDescription": "整理取件码、运单号与物流轨迹，支持淘宝、京东、菜鸟、拼多多、丰巢等平台账号授权同步，以及待取、在途、签收和已取件状态管理、通知、实时活动与小组件。平台页面变化可能导致同步失败，重要取件信息请以官方应用为准。",
       "iconURL": "https://raw.githubusercontent.com/O96u/ParcelHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "1.2.3",
-      "versionDate": "2026-11-24",
+      "version": "1.2.5",
+      "versionDate": "2026-12-15",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.3/ParcelHelper.ipa"
+      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.2.5/ParcelHelper.ipa"
     },
     {
       "name": "WQManager",
