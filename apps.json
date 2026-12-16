@@ -11,10 +11,10 @@
       "subtitle": "iOS 系统配置工具箱",
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语，防白苹果安全加固版）。",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.10",
-      "versionDate": "2026-12-15",
+      "version": "1.0.11",
+      "versionDate": "2026-12-16",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa"
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa"
     },
     {
       "name": "iPadn",
@@ -95,10 +95,10 @@
       "subtitle": "微信灰度实验开关",
       "localizedDescription": "微信实验室：在 iPhone 上开关微信的灰度实验（液态玻璃、首页右上角搜索、半屏相册、朋友圈个人页改版等），不注入、不重签微信，无需越狱，只改写微信本地的实验缓存。支持 iOS 27.3 beta 1 及以下（iOS 26.x 需 alt flags），依赖 worse_query，签名证书需提供可用的 App Group；巨魔用户可用上游的 .tipa。写入前需彻底退出微信，关开关会还原到首次修改前的状态。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "2.0.3",
-      "versionDate": "2026-12-12",
+      "version": "2.0.5",
+      "versionDate": "2026-12-16",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa"
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa"
     },
     {
       "name": "XMGO",
@@ -119,10 +119,10 @@
       "subtitle": "钱包卡面与系统定制工具",
       "localizedDescription": "iOS 16.0–27.3 系统定制工具：修改钱包卡面、自定义应用图标与角标、状态栏覆盖（运营商、网络类型、信号、时间、电量等）、相机开关、系统微调、通话录音提示音静音，并提供快捷指令与 iOS 18+ 控制中心组件。无需 App Group 或配对文件。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "0.2.3",
-      "versionDate": "2026-12-14",
+      "version": "0.2.5",
+      "versionDate": "2026-12-16",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa"
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa"
     }
   ]
 }
