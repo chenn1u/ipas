@@ -75,15 +75,15 @@
     {
       "name": "WQ Files",
       "type": "1",
-      "version": "0.9.74",
-      "versionDate": "2026-12-17T00:00:00+08:00",
+      "version": "0.9.75",
+      "versionDate": "2026-12-18T00:00:00+08:00",
       "versionDescription": "文件浏览与应用数据管理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "",
-      "size": "4032978"
+      "size": "4056626"
     },
     {
       "name": "小果影视",
