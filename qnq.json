@@ -114,15 +114,15 @@
     {
       "name": "XMGO",
       "type": "1",
-      "version": "0.1.0",
-      "versionDate": "2026-12-08T00:00:00+08:00",
+      "version": "0.1.1",
+      "versionDate": "2026-12-19T00:00:00+08:00",
       "versionDescription": "第三方喜马拉雅听书客户端",
       "lock": "0",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
       "tintColor": "",
-      "size": "27988910"
+      "size": "29110128"
     },
     {
       "name": "Facet",

@@ -107,10 +107,10 @@
       "subtitle": "第三方喜马拉雅听书客户端",
       "localizedDescription": "基于 Flutter 的第三方喜马拉雅音频客户端，沿用 XMPlus 的音频业务：浏览推荐、榜单与分类，搜索专辑、声音与主播，书架管理收藏、收听历史与下载，播放器支持队列、倍速与定时关闭，外观可选浅色、深色或跟随系统（iOS 26 支持原生 Liquid Glass）。需自行签名安装，覆盖安装能否保留资料取决于签名所用的应用标识。",
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
-      "version": "0.1.0",
-      "versionDate": "2026-12-08",
+      "version": "0.1.1",
+      "versionDate": "2026-12-19",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa"
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa"
     },
     {
       "name": "Facet",
