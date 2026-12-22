@@ -28,7 +28,7 @@ iOS 侧载 IPA 源。同一批应用提供两份源文件，LiveContainer 与全
 | iPadn | https://github.com/mengangs/ipadn | 2.3.5 |
 | GestaltX | https://github.com/huami1314/GestaltX | 1.1.1 |
 | ParcelHelper | https://github.com/O96u/ParcelHelper | 1.2.5 |
-| WQManager | https://github.com/hseons/WQManager | 0.7.1 |
+| WQManager | https://github.com/hseons/WQManager | 0.7.2 |
 | WQ Files | https://github.com/kolbicz/WQFiles | 0.9.80 |
 | 小果影视 | https://github.com/Xanerix/guoapp | 2.0.6 |
 | WCLab | https://github.com/huami1314/WCLab | 2.0.5 |
