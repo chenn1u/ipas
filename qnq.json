@@ -36,15 +36,15 @@
     {
       "name": "GestaltX",
       "type": "1",
-      "version": "1.1.1",
-      "versionDate": "2026-11-13T00:00:00+08:00",
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T00:00:00+08:00",
       "versionDescription": "MobileGestalt 编辑工具",
       "lock": "0",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "",
-      "size": "6774794"
+      "size": "7142403"
     },
     {
       "name": "ParcelHelper",
@@ -70,20 +70,20 @@
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "",
-      "size": "1852373"
+      "size": "1878423"
     },
     {
       "name": "WQ Files",
       "type": "1",
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T00:00:00+08:00",
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T00:00:00+08:00",
       "versionDescription": "文件浏览与应用数据管理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "",
-      "size": "4250537"
+      "size": "4304521"
     },
     {
       "name": "小果影视",
@@ -114,15 +114,15 @@
     {
       "name": "XMGO",
       "type": "1",
-      "version": "0.1.1",
-      "versionDate": "2026-12-19T00:00:00+08:00",
+      "version": "0.1.2",
+      "versionDate": "2026-12-23T00:00:00+08:00",
       "versionDescription": "第三方喜马拉雅听书客户端",
       "lock": "0",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
       "tintColor": "",
-      "size": "29110128"
+      "size": "29114638"
     },
     {
       "name": "Facet",

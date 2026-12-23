@@ -35,10 +35,10 @@
       "subtitle": "MobileGestalt 编辑工具",
       "localizedDescription": "适用于 iPhone 和 iPad 的 MobileGestalt 编辑工具，提供显示、设备、iPad、Apple 智能等预设，以及字段编辑、更改管理、备份与注销功能。需 iOS / iPadOS 27.x，详见上游说明。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "1.1.1",
-      "versionDate": "2026-11-13",
+      "version": "1.2.4",
+      "versionDate": "2026-12-22",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa"
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa"
     },
     {
       "name": "ParcelHelper",
@@ -71,10 +71,10 @@
       "subtitle": "文件浏览与应用数据管理工具",
       "localizedDescription": "基于 worse_query 的 iOS 文件浏览器、应用数据管理器与缓存清理工具，无需越狱或内核漏洞即可访问其他应用和系统容器。支持 iOS 26.0–26.7.2 与 iOS 27.0–27.3 beta 1；iOS 27.3 beta 2 及以上因上游补丁不可用。",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "version": "0.9.80",
-      "versionDate": "2026-12-20",
+      "version": "0.9.90",
+      "versionDate": "2026-12-22",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa"
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa"
     },
     {
       "name": "小果影视",
@@ -107,10 +107,10 @@
       "subtitle": "第三方喜马拉雅听书客户端",
       "localizedDescription": "基于 Flutter 的第三方喜马拉雅音频客户端，沿用 XMPlus 的音频业务：浏览推荐、榜单与分类，搜索专辑、声音与主播，书架管理收藏、收听历史与下载，播放器支持队列、倍速与定时关闭，外观可选浅色、深色或跟随系统（iOS 26 支持原生 Liquid Glass）。需自行签名安装，覆盖安装能否保留资料取决于签名所用的应用标识。",
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
-      "version": "0.1.1",
-      "versionDate": "2026-12-19",
+      "version": "0.1.2",
+      "versionDate": "2026-12-23",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa"
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa"
     },
     {
       "name": "Facet",
