@@ -10,15 +10,15 @@
     {
       "name": "Erosion",
       "type": "1",
-      "version": "1.0.11",
-      "versionDate": "2026-12-16T00:00:00+08:00",
+      "version": "1.0.16",
+      "versionDate": "2026-12-24T00:00:00+08:00",
       "versionDescription": "iOS 系统配置工具箱",
       "lock": "0",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.16/Erosion_v1.0.16_Bilingual.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "tintColor": "",
-      "size": "7104594"
+      "size": "7479681"
     },
     {
       "name": "iPadn",
@@ -62,28 +62,28 @@
     {
       "name": "WQManager",
       "type": "1",
-      "version": "0.7.2",
-      "versionDate": "2026-12-22T00:00:00+08:00",
+      "version": "0.7.3",
+      "versionDate": "2026-12-23T00:00:00+08:00",
       "versionDescription": "应用数据备份与缓存清理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "",
-      "size": "1878423"
+      "size": "1885247"
     },
     {
       "name": "WQ Files",
       "type": "1",
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T00:00:00+08:00",
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T00:00:00+08:00",
       "versionDescription": "文件浏览与应用数据管理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "",
-      "size": "4304521"
+      "size": "4370774"
     },
     {
       "name": "小果影视",
