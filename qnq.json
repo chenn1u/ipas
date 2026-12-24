@@ -10,15 +10,15 @@
     {
       "name": "Erosion",
       "type": "1",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "versionDate": "2026-12-24T00:00:00+08:00",
       "versionDescription": "iOS 系统配置工具箱",
       "lock": "0",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.16/Erosion_v1.0.16_Bilingual.ipa",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
       "tintColor": "",
-      "size": "7479681"
+      "size": "7485332"
     },
     {
       "name": "iPadn",

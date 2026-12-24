@@ -24,7 +24,7 @@ iOS 侧载 IPA 源。同一批应用提供两份源文件，LiveContainer 与全
 <!-- apps:begin -->
 | 软件 | 主页 | 版本 |
 | --- | --- | --- |
-| Erosion | https://github.com/Kianuni/Erosion-CN | 1.0.16 |
+| Erosion | https://github.com/Kianuni/Erosion-CN | 1.0.17 |
 | iPadn | https://github.com/mengangs/ipadn | 2.3.5 |
 | GestaltX | https://github.com/huami1314/GestaltX | 1.2.4 |
 | ParcelHelper | https://github.com/O96u/ParcelHelper | 1.2.5 |
