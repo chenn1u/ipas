@@ -11,10 +11,10 @@
       "subtitle": "iOS 系统配置工具箱",
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语，防白苹果安全加固版）。",
       "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
-      "version": "1.0.17",
+      "version": "1.0.19",
       "versionDate": "2026-12-24",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa"
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa"
     },
     {
       "name": "iPadn",
@@ -71,10 +71,10 @@
       "subtitle": "文件浏览与应用数据管理工具",
       "localizedDescription": "基于 worse_query 的 iOS 文件浏览器、应用数据管理器与缓存清理工具，无需越狱或内核漏洞即可访问其他应用和系统容器。支持 iOS 26.0–26.7.2 与 iOS 27.0–27.3 beta 1；iOS 27.3 beta 2 及以上因上游补丁不可用。",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "version": "0.9.91",
-      "versionDate": "2026-12-23",
+      "version": "0.9.92",
+      "versionDate": "2026-12-24",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa"
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa"
     },
     {
       "name": "小果影视",
