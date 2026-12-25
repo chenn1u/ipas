@@ -34,6 +34,7 @@ iOS 侧载 IPA 源。同一批应用提供两份源文件，LiveContainer 与全
 | WCLab | https://github.com/huami1314/WCLab | 2.0.5 |
 | XMGO | https://github.com/juzinailao/XMGO | 0.1.2 |
 | Facet | https://github.com/huami1314/Facet | 0.2.6 |
+| 轻哩 LiLite | https://github.com/liuliuya2333/LiLite | 1.0.80 |
 <!-- apps:end -->
 
 ## 更新方式

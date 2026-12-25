@@ -26,6 +26,7 @@ SOURCES = [
     {"bundleIdentifier": "com.huami.wclab", "repo": "huami1314/WCLab"},
     {"bundleIdentifier": "com.xmgo.player", "repo": "juzinailao/XMGO"},
     {"bundleIdentifier": "com.huami.facet", "repo": "huami1314/Facet"},
+    {"bundleIdentifier": "com.liuliuya.PiliNative", "repo": "liuliuya2333/LiLite"},
 ]
 
 headers = {

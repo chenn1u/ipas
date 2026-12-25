@@ -136,6 +136,19 @@
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "",
       "size": "2621336"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "type": "1",
+      "version": "1.0.80",
+      "versionDate": "2026-12-16T00:00:00+08:00",
+      "versionDescription": "哔哩哔哩第三方客户端",
+      "lock": "0",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "",
+      "size": "40195621"
     }
   ]
 }
