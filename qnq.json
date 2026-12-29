@@ -75,15 +75,15 @@
     {
       "name": "WQ Files",
       "type": "1",
-      "version": "0.9.94",
-      "versionDate": "2026-12-27T00:00:00+08:00",
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T00:00:00+08:00",
       "versionDescription": "文件浏览与应用数据管理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "",
-      "size": "4429123"
+      "size": "4448155"
     },
     {
       "name": "小果影视",
@@ -114,28 +114,28 @@
     {
       "name": "XMGO",
       "type": "1",
-      "version": "0.1.2",
-      "versionDate": "2026-12-23T00:00:00+08:00",
+      "version": "0.1.3",
+      "versionDate": "2026-12-28T00:00:00+08:00",
       "versionDescription": "第三方喜马拉雅听书客户端",
       "lock": "0",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.3/XMGO.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
       "tintColor": "",
-      "size": "29114638"
+      "size": "29118138"
     },
     {
       "name": "Facet",
       "type": "1",
-      "version": "0.2.6",
-      "versionDate": "2026-12-20T00:00:00+08:00",
+      "version": "0.4.0",
+      "versionDate": "2026-12-29T00:00:00+08:00",
       "versionDescription": "钱包卡面与系统定制工具",
       "lock": "0",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "",
-      "size": "2621336"
+      "size": "3953348"
     },
     {
       "name": "轻哩 LiLite",

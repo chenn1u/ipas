@@ -29,11 +29,11 @@ iOS 侧载 IPA 源。同一批应用提供两份源文件，LiveContainer 与全
 | GestaltX | https://github.com/huami1314/GestaltX | 1.2.4 |
 | ParcelHelper | https://github.com/O96u/ParcelHelper | 1.2.5 |
 | WQManager | https://github.com/hseons/WQManager | 0.7.3 |
-| WQ Files | https://github.com/kolbicz/WQFiles | 0.9.94 |
+| WQ Files | https://github.com/kolbicz/WQFiles | 0.9.95 |
 | 小果影视 | https://github.com/Xanerix/guoapp | 2.0.6 |
 | WCLab | https://github.com/huami1314/WCLab | 2.0.5 |
-| XMGO | https://github.com/juzinailao/XMGO | 0.1.2 |
-| Facet | https://github.com/huami1314/Facet | 0.2.6 |
+| XMGO | https://github.com/juzinailao/XMGO | 0.1.3 |
+| Facet | https://github.com/huami1314/Facet | 0.4.0 |
 | 轻哩 LiLite | https://github.com/liuliuya2333/LiLite | 1.0.80 |
 <!-- apps:end -->
 
