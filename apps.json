@@ -47,10 +47,10 @@
       "subtitle": "快递取件与物流管理工具",
       "localizedDescription": "整理取件码、运单号与物流轨迹，支持淘宝、京东、菜鸟、拼多多、丰巢等平台账号授权同步，以及待取、在途、签收和已取件状态管理、通知、实时活动与小组件。平台页面变化可能导致同步失败，重要取件信息请以官方应用为准。",
       "iconURL": "https://raw.githubusercontent.com/O96u/ParcelHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "1.3.1",
-      "versionDate": "2026-12-30",
+      "version": "1.3.9",
+      "versionDate": "2026-12-31",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.1/ParcelHelper.ipa"
+      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa"
     },
     {
       "name": "WQManager",
@@ -119,10 +119,10 @@
       "subtitle": "钱包卡面与系统定制工具",
       "localizedDescription": "iOS 16.0–27.3 系统定制工具：修改钱包卡面、自定义应用图标与角标、状态栏覆盖（运营商、网络类型、信号、时间、电量等）、相机开关、系统微调、通话录音提示音静音，并提供快捷指令与 iOS 18+ 控制中心组件。无需 App Group 或配对文件。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "0.4.5",
-      "versionDate": "2026-12-29",
+      "version": "0.4.9",
+      "versionDate": "2026-12-31",
       "versionDescription": "同步上游最新 Release。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa"
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa"
     },
     {
       "name": "轻哩 LiLite",

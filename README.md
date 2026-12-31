@@ -27,13 +27,13 @@ iOS 侧载 IPA 源。同一批应用提供两份源文件，LiveContainer 与全
 | Erosion | https://github.com/Kianuni/Erosion-CN | 1.0.19 |
 | iPadn | https://github.com/mengangs/ipadn | 2.3.5 |
 | GestaltX | https://github.com/huami1314/GestaltX | 1.2.4 |
-| ParcelHelper | https://github.com/O96u/ParcelHelper | 1.3.1 |
+| ParcelHelper | https://github.com/O96u/ParcelHelper | 1.3.9 |
 | WQManager | https://github.com/hseons/WQManager | 0.7.3 |
 | WQ Files | https://github.com/kolbicz/WQFiles | 0.9.95 |
 | 小果影视 | https://github.com/Xanerix/guoapp | 2.0.6 |
 | WCLab | https://github.com/huami1314/WCLab | 2.0.5 |
 | XMGO | https://github.com/juzinailao/XMGO | 0.1.3 |
-| Facet | https://github.com/huami1314/Facet | 0.4.5 |
+| Facet | https://github.com/huami1314/Facet | 0.4.9 |
 | 轻哩 LiLite | https://github.com/liuliuya2333/LiLite | 1.0.80 |
 <!-- apps:end -->
 
