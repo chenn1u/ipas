@@ -49,15 +49,15 @@
     {
       "name": "ParcelHelper",
       "type": "1",
-      "version": "1.3.9",
-      "versionDate": "2026-12-31T00:00:00+08:00",
+      "version": "1.3.11",
+      "versionDate": "2027-01-01T00:00:00+08:00",
       "versionDescription": "快递取件与物流管理工具",
       "lock": "0",
-      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.9/ParcelHelper.ipa",
+      "downloadURL": "https://github.com/O96u/ParcelHelper/releases/download/v1.3.11/ParcelHelper.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/O96u/ParcelHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "",
-      "size": "6556138"
+      "size": "6683667"
     },
     {
       "name": "WQManager",
@@ -101,15 +101,15 @@
     {
       "name": "WCLab",
       "type": "1",
-      "version": "2.0.5",
-      "versionDate": "2026-12-16T00:00:00+08:00",
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T00:00:00+08:00",
       "versionDescription": "微信灰度实验开关",
       "lock": "0",
-      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "",
-      "size": "1152643"
+      "size": "1164982"
     },
     {
       "name": "XMGO",
@@ -127,15 +127,15 @@
     {
       "name": "Facet",
       "type": "1",
-      "version": "0.4.9",
+      "version": "0.4.12",
       "versionDate": "2026-12-31T00:00:00+08:00",
       "versionDescription": "钱包卡面与系统定制工具",
       "lock": "0",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "",
-      "size": "4244297"
+      "size": "4251661"
     },
     {
       "name": "轻哩 LiLite",
